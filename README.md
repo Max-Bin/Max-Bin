@@ -10,7 +10,9 @@ I work on end-to-end driving models at [TIER IV](https://github.com/tier4) and o
 
 The ROS 2 / Autoware runtime for **OnePlanner** end-to-end planning models. It turns the LiDAR point cloud, vector map, route, traffic-light states and ego state into a trajectory, running the model with TensorRT at the LiDAR's rate: **12.7 ms p50** for the whole pass, with the BEV history kept on the GPU. Model on [Hugging Face](https://huggingface.co/AutowareFoundation/oneplanner).
 
-<a href="https://github.com/autowarefoundation/autoware_oneplanner"><img src="https://raw.githubusercontent.com/autowarefoundation/autoware_oneplanner/HEAD/media/oneplanner_scenes.png" alt="OnePlanner on six replayed urban scenes: intersections, turns, red lights and queued traffic, with the planned 6 s trajectory drawn over the LiDAR cloud and vector map" width="100%"></a>
+<p align="center">
+  <a href="https://github.com/autowarefoundation/autoware_oneplanner"><img src="https://raw.githubusercontent.com/autowarefoundation/autoware_oneplanner/HEAD/media/oneplanner_scenes.png" alt="OnePlanner on six replayed urban scenes: intersections, turns, red lights and queued traffic, with the planned 6 s trajectory drawn over the LiDAR cloud and vector map" width="60%"></a>
+</p>
 
 ### End-to-end planning in Autoware
 
