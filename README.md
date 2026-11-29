@@ -6,7 +6,7 @@ I work on end-to-end driving models at [TIER IV](https://github.com/tier4) and o
 
 ## Work
 
-### End-to-end planning in Autoware
+### End-to-end planning in autonomous driving
 
 | | |
 | --- | --- |
