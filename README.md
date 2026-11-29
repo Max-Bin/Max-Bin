@@ -2,45 +2,27 @@
   <img src="banner.svg" alt="Max-Bin — Physical AI engineer in Tokyo" width="100%">
 </p>
 
-I work on end-to-end driving models and getting them to run fast on real vehicles at [TIER IV](https://github.com/tier4), contribute to [Autoware](https://github.com/autowarefoundation), and tinker with LLM agents and multimodal foundation models on the side.
+I work on end-to-end driving models at [TIER IV](https://github.com/tier4) and on getting them to run in real time inside [Autoware](https://github.com/autowarefoundation).
 
-## Things I've made
+## Work
 
-### [autoware_viz](https://github.com/Max-Bin/autoware_viz)
+### [autoware_oneplanner](https://github.com/autowarefoundation/autoware_oneplanner)
 
-Render a planner's trajectories over a recorded drive — chase-camera and bird's-eye frames, reels and scene figures for ROS 2 / Autoware.
+The ROS 2 / Autoware runtime for **OnePlanner** end-to-end planning models. It turns the LiDAR point cloud, vector map, route, traffic-light states and ego state into a trajectory, running the model with TensorRT at the LiDAR's rate: **12.7 ms p50** for the whole pass, with the BEV history kept on the GPU. Model on [Hugging Face](https://huggingface.co/AutowareFoundation/oneplanner).
 
-<p>
-  <a href="https://github.com/Max-Bin/autoware_viz"><img src="https://raw.githubusercontent.com/Max-Bin/autoware_viz/HEAD/media/chase_view.png" alt="autoware_viz chase-camera view" width="49%"></a>
-  <a href="https://github.com/Max-Bin/autoware_viz"><img src="https://raw.githubusercontent.com/Max-Bin/autoware_viz/HEAD/media/bev_view.png" alt="autoware_viz bird's-eye view" width="49%"></a>
-</p>
+<a href="https://github.com/autowarefoundation/autoware_oneplanner"><img src="https://raw.githubusercontent.com/autowarefoundation/autoware_oneplanner/HEAD/media/oneplanner_scenes.png" alt="OnePlanner on six replayed urban scenes: intersections, turns, red lights and queued traffic, with the planned 6 s trajectory drawn over the LiDAR cloud and vector map" width="100%"></a>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/Max-Bin/autoware-dev-skill">autoware-dev-skill</a></h3>
-      A Claude Code skill for Autoware development and debugging: architecture, package creation, node patterns and issue diagnosis across the stack.
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/Max-Bin/duo">duo</a></h3>
-      An orchestration runtime for coding agents that treats premium requests as a scarce resource.
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/Max-Bin/kimi-monitor">kimi-monitor</a></h3>
-      A lightweight watcher that emails you when your Kimi usage quota resets.
-    </td>
-  </tr>
-</table>
+### End-to-end planning in Autoware
 
-## Open source
-
-| Project | What I work on |
+| | |
 | --- | --- |
-| [autowarefoundation/autoware_universe](https://github.com/autowarefoundation/autoware_universe/pulls?q=is%3Apr+author%3AMax-Bin+is%3Amerged) | End-to-end planning (VAD, Diffusion Planner) with TensorRT, CARLA closed-loop interface |
-| [tier4/Diffusion-Planner](https://github.com/tier4/Diffusion-Planner/pulls?q=is%3Apr+author%3AMax-Bin+is%3Amerged) | Diffusion-based trajectory planning for autonomous driving |
-| [autowarefoundation/alpamayo-autoware](https://github.com/autowarefoundation/alpamayo-autoware/pulls?q=is%3Apr+author%3AMax-Bin+is%3Amerged) | TensorRT engines and GPU-resident preprocessing for Alpamayo inference |
-| [autowarefoundation/autoware-documentation](https://github.com/autowarefoundation/autoware-documentation/pulls?q=is%3Apr+author%3AMax-Bin+is%3Amerged) | Docs |
+| [**autoware_universe**](https://github.com/autowarefoundation/autoware_universe/pulls?q=is%3Apr+author%3AMax-Bin+is%3Amerged) | TensorRT deployment of VAD and Diffusion Planner, the VAD TensorRT plugins, and the CARLA interface for closed-loop end-to-end simulation with multi-camera sensor kits |
+| [**Diffusion-Planner**](https://github.com/tier4/Diffusion-Planner/pulls?q=is%3Apr+author%3AMax-Bin+is%3Amerged) | Training and evaluation of TIER IV's diffusion-based planner: RL fine-tuning, EPDMS and temporal-stability validation metrics, ONNX export |
+| [**alpamayo-autoware**](https://github.com/autowarefoundation/alpamayo-autoware/pulls?q=is%3Apr+author%3AMax-Bin+is%3Amerged) | TensorRT expert engine and GPU-resident preprocessing for Alpamayo vision-language-action inference |
 
-## Currently into
+### Tooling
 
-End-to-end driving models · occupancy and 3D scene understanding · vision-language models · agent tooling and memory
+| | |
+| --- | --- |
+| [**autoware_viz**](https://github.com/Max-Bin/autoware_viz) | Renders a planner's trajectories over a recorded drive as chase-camera and bird's-eye frames, reels and scene figures. It drew the figure above. |
+| [**autoware-dev-skill**](https://github.com/Max-Bin/autoware-dev-skill) | A Claude Code skill for Autoware development and debugging across perception, planning, control and localization |
